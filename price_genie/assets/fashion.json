@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "name": "Nike Running Shoes",
+      "image": "https://static.nike.com/a/images/f_auto,cs_srgb/w_960,c_limit/5b1a9ccf-1ec8-4e62-958f-5f301b9e851f/what-are-the-best-nike-basketball-shoes.jpg",
+      "amazon_price": 2999,
+      "flipkart_price": 2799,
+      "meesho_price": 2600,
+      "rating": 4.3,
+      "flipkart_link": "https://www.flipkart.com/nike-running-shoes-women/p/itm6e7f72a4650b9?pid=SHOHHAE5TW6FZE6Q&lid=LSTSHOHHAE5TW6FZE6Q5ACB1M&marketplace=FLIPKART&q=Nike+Running+Shoes+red+&store=osp%2Fcil%2F1cu&srno=s_1_4&otracker=search&otracker1=search&fm=Search&iid=6db46ab7-773a-4661-ac11-adb7491ef471.SHOHHAE5TW6FZE6Q.SEARCH&ppt=sp&ppn=sp&ssid=cqepr190740000001779996499422&qH=e04409a6784b4474&ov_redirect=true",
+      "amazon_link":"https://www.amazon.in/Nike-Revolution-White-Orange-Pulse-Black-Running/dp/B0FQJL2M5W/ref=cs_sr_dp_2?crid=324NXMXYPUWGI&dib=eyJ2IjoiMSJ9.dTccM7nXlFgEb7cgE_BAhaarLhT5CMkHjmIC2lsX-6q_xSVAzPdMeLRciUy1eIGqOK0yzuIuce78XpBAsOHFZSmzrzTnFG1GPD7SadJH_OqXhIX61GPKgcLCWzX2E3fTv55_lYhvXbJj1xAjdG_EvjbCv53hTOCFVcctdbxB9ZdorPYy8OYdlNWUeBapL-GAtofN4A8KwRjAB6nzgw35X5gWtiMEZioOvQB4LIcYq3mkyXg5r-PJgUeW9Xm7Q_RVftUPLFMuaY7Sz7_qWRoLjIAvjFjRqxS-gztNlCvyAIY._ZLO2lnUJaP5DEegpjplB5TI2Jx4FZ18gQLupxY2Yy8&dib_tag=se&keywords=nike%2Brunning%2Bshoes%2Bwomen%2Bshoes&qid=1779996618&sprefix=nike%2Brunning%2Bshoes%2Brwomen%2Bshos%2Caps%2C347&sr=8-3&th=1&psc=1",
+      "meesho_link": ""
+    },
+    {
+      "name": "Levi's Jeans",
+      "image": "https://m.media-amazon.com/images/I/71QxZP5hZlL._AC_UL1500_.jpg",
+      "amazon_price": 1999,
+      "flipkart_price": 1899,
+      "meesho_price": 1750,
+      "rating": 4.2,
+      "flipkart_link": "https://www.flipkart.com/levi-s-straight-fit-men-dark-blue-jeans/p/itm75b0b0277ddec?pid=JEAHGW5HHUCKUCRX&lid=LSTJEAHGW5HHUCKUCRXPAQDMK&marketplace=FLIPKART&q=levise+jeanse&store=clo%2Fvua%2Fk58&srno=s_1_3&otracker=search&otracker1=search&fm=Search&iid=c608947f-e68b-487b-9c68-c35ff5d98473.JEAHGW5HHUCKUCRX.SEARCH&ppt=sp&ppn=sp&ssid=sghlxl74000000001779996722134&qH=88d5e821d9baf1d8&ov_redirect=true",
+      "amazon_link":"https://www.amazon.in/gp/aw/d/B019XSHCG4/?_encoding=UTF8&pd_rd_plhdr=t&aaxitk=1855b30d083c17fbf9e078c1f62304f7&hsa_cr_id=0&qid=1779996676&sr=1-1-e0fa1fdd-d857-4087-adda-5bd576b25987&i=aps&aref=hdMiASbLu6&ref_=sbx__sbtcd_asin_0_img&pd_rd_w=Ui0z8&content-id=amzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05%3Aamzn1.sym.9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_p=9269eab1-ae85-443b-9ec2-b2fa4ebaad05&pf_rd_r=7Z44C1DMVY6DN50WK9S7&pd_rd_wg=vIdQI&pd_rd_r=e3bb3519-af47-4b4d-a6b5-2317521f12ed&th=1&psc=1",
+      "meesho_link": ""
+    },
+    {
+      "name": "Puma T-Shirt",
+      "image": "https://www.amazon.in/Puma-532653-Men-T-Shirt/dp/B0CCTYKJ7Z",
+      "amazon_price": 999,
+      "flipkart_price": 899,
+      "meesho_price": 850,
+      "rating": 4.1,
+      "flipkart_link": "https://www.flipkart.com/puma-solid-men-polo-neck-red-t-shirt/p/itm5ae94aaeef3a3?pid=TSHH4D2FZ8CHZJVU&lid=LSTTSHH4D2FZ8CHZJVUE2LI17&marketplace=FLIPKART&q=Puma+T-Shirt&store=clo%2Fash%2Fank&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=en_3ECtrI3vXnb8ZFJC-sRe8D8xrYAjDSbtIeK_NkOzllvLI2YJBg_h3Bz4OT9sWLw-rDB6sZ9mzTopYWXGMNkIqvUFjCTyOHoHZs-Z5_PS_w0%3D&ppt=sp&ppn=sp&ssid=mmyldmfc4g0000001779996755364&qH=abac3ee98118c5f0&ov_redirect=true",
+      "amazon_link":"https://www.amazon.in/Puma-Solid-T-Shirt-687093_Team-Regal/dp/B0DDTH33PL/ref=sr_1_7?crid=7ASTIB5JTAP8&dib=eyJ2IjoiMSJ9.13PB64nVfZWk0aMB8xLUsRKmFdSHtsPgczc6CVMQflt5EWIWqdSdEwby-CUUH4NYzUDxHxdY8pE2BIYF6OlTeB3ce9JnYkkilA5GcanmH4knA5SkVD9rrXqc2zG3IpQaiDVMdmXvAiA3yeA7KoE8avnBMG2GQSLreLsS54_WiduRwUOFrvj_LVVxCqHIbxv6q5rt9_TG7a5bS69liPo-_5ZCdOZQRt-PW4cw5hMiONh-DuwY7LsnFWVnCuIdJR1OtwVdLEpfcCc5jyasccaZRZK0lV8ic7F6jVcjMuKviDw.M0pMTB1WilWSjGUqAIK8a8sFfgC3Ic9TTrVIanf3UUw&dib_tag=se&keywords=Puma%2BT-Shirt&qid=1779996797&s=apparel&sprefix=puma%2Bt-shirt%2Capparel%2C334&sr=1-7&th=1&psc=1",
+      "meesho_link": ""
+    }
+  ]
+}

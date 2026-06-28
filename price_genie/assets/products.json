@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Samsung Galaxy M14 5G",
+      "image": "https://m.media-amazon.com/images/I/81-sve5Uj9L._AC_SL1500_.jpg",
+      "amazon_price": 12999,
+      "flipkart_price": 12499,
+      "meesho_price": 13200,
+      "rating": 4.3
+    },
+    {
+      "id": 2,
+      "name": "Boat Airdopes 170",
+      "image": "https://m.media-amazon.com/images/I/61IK2oJjKCL._AC_SL1500_.jpg",
+      "amazon_price": 999,
+      "flipkart_price": 1049,
+      "meesho_price": 950,
+      "rating": 4.1
+    },
+    {
+      "id": 3,
+      "name": "Noise Pulse 4 Max Smartwatch",
+      "image": "https://m.media-amazon.com/images/I/61ekm1L7iRL._AC_SL1500_.jpg",
+      "amazon_price": 1499,
+      "flipkart_price": 1599,
+      "meesho_price": 1450,
+      "rating": 4.2
+    },
+    {
+      "id": 4,
+      "name": "HP Wireless Keyboard & Mouse Combo",
+      "image": "https://m.media-amazon.com/images/I/71f0pRtgJdL._AC_SL1500_.jpg",
+      "amazon_price": 899,
+      "flipkart_price": 850,
+      "meesho_price": 920,
+      "rating": 4.4
+    },
+    {
+      "id": 5,
+      "name": "Lenovo Backpack 25L",
+      "image": "https://m.media-amazon.com/images/I/71hKQmD8lSS._AC_SL1500_.jpg",
+      "amazon_price": 699,
+      "flipkart_price": 650,
+      "meesho_price": 630,
+      "rating": 4.0
+    },
+
+    {
+      "id": 6,
+      "name": "iPhone 14",
+      "image": "https://m.media-amazon.com/images/I/61cwywLZR-L._AC_SL1500_.jpg",
+      "amazon_price": 71999,
+      "flipkart_price": 69999,
+      "meesho_price": 70500,
+      "rating": 4.6
+    },
+    {
+      "id": 7,
+      "name": "Samsung Galaxy S23",
+      "image": "https://m.media-amazon.com/images/I/71goZuIha-L._AC_SL1500_.jpg",
+      "amazon_price": 55999,
+      "flipkart_price": 54999,
+      "meesho_price": 55200,
+      "rating": 4.5
+    },
+    {
+      "id": 8,
+      "name": "Dell Inspiron Laptop",
+      "image": "https://m.media-amazon.com/images/I/71vFKBpKakL._AC_SL1500_.jpg",
+      "amazon_price": 59999,
+      "flipkart_price": 58999,
+      "meesho_price": 59200,
+      "rating": 4.3
+    },
+    {
+      "id": 9,
+      "name": "Sony WH-1000XM4 Headphones",
+      "image": "https://m.media-amazon.com/images/I/61vFO3R5UNL._AC_SL1500_.jpg",
+      "amazon_price": 19999,
+      "flipkart_price": 18999,
+      "meesho_price": 19500,
+      "rating": 4.7
+    },
+    {
+      "id": 10,
+      "name": "JBL Bluetooth Speaker",
+      "image": "https://m.media-amazon.com/images/I/71a5c7oZ1VL._AC_SL1500_.jpg",
+      "amazon_price": 2999,
+      "flipkart_price": 2799,
+      "meesho_price": 2850,
+      "rating": 4.4
+    }
+  ]
+}

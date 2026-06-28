@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Nakuru Mart",
+    "category": "Grocery & Stationery",
+    "distance_km": 0.5,
+    "tag": "Best Deals",
+    "address": "12 Market Road"
+  },
+  {
+    "id": 2,
+    "name": "Salem Fruits & Veggies",
+    "category": "Fruits & Vegetables",
+    "distance_km": 1.0,
+    "tag": "Best Deals",
+    "address": "45 Green Lane"
+  },
+  {
+    "id": 3,
+    "name": "ClearMed Hub",
+    "category": "Fitness & Medical",
+    "distance_km": 24.0,
+    "tag": "Best Deals",
+    "address": "88 Health St"
+  },
+  {
+    "id": 4,
+    "name": "TechPoint Electronics",
+    "category": "Electronics",
+    "distance_km": 2.3,
+    "tag": "Top Rated",
+    "address": "101 Tech Park"
+  },
+  {
+    "id": 5,
+    "name": "Fashion Hive",
+    "category": "Fashion",
+    "distance_km": 3.1,
+    "tag": "New Arrivals",
+    "address": "7 Style Avenue"
+  }
+]

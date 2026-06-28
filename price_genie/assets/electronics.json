@@ -1,0 +1,136 @@
+{
+  "products": [
+    {
+      "name": "iPhone 15 Pro",
+      "image": "https://m.media-amazon.com/images/I/81dT7CUY6GL._AC_SL1500_.jpg",
+      "amazon_price": 134999,
+      "flipkart_price": 132999,
+      "meesho_price": 133500,
+      "amazon_link": "https://www.amazon.in/Apple-iPhone-15-Pro-128/dp/B0CHX2DRGV",
+      "flipkart_link": "https://www.flipkart.com/apple-iphone-15-pro-black-titanium-128-gb/p/itm96f61fdd7e604",
+      "meesho_link": "https://www.meesho.com/",
+
+      "rating": 4.8
+    },
+    {
+      "name": "Samsung Galaxy S24",
+      "image": "https://m.media-amazon.com/images/I/71x0QyY2JSL._AC_SL1500_.jpg",
+      "amazon_price": 79999,
+      "flipkart_price": 76999,
+      "meesho_price": 78000,
+      "amazon_link": "https://www.amazon.in/Samsung-Galaxy-Snapdragon-Onyx-Black/dp/B0GGJ3GPJS/ref=sr_1_1?adgrpid=161823720391&dib=eyJ2IjoiMSJ9._i7PZRU2ZdP15l_2y_Nijc5T0SPsP2PKjWSTDyTqo8jK9_TIBG3BNNHktzjrmxxtY5eHSOmZLkXB_IKNqdyePf6zWny6OJKS3s83nDtf4KFmisXBspxbLgH-",
+      "flipkart_link": "https://www.flipkart.com/samsung-galaxy-s24-5g-snapdragon-onyx-black-128-gb/p/itm3469a7107606f",
+      "rating": 4.6
+    },
+    {
+      "name": "MacBook Air M2",
+      "image": "https://m.media-amazon.com/images/I/71jG+e7roXL._AC_SL1500_.jpg",
+      "amazon_price": 114999,
+      "flipkart_price": 112999,
+      "meesho_price": 113500,
+      "amazon_link": "https://www.amazon.in/Apple-2026-MacBook-Laptop-chip/dp/B0GR1HPR1W/ref=sr_1_1_sspa?adgrpid=62424040314&dib=eyJ2IjoiMSJ9.cVZmuypfCHaeYDIrkQeofLCG3QUi5Cq1NV1VSJ9bXUnLqImPpEiK1QzCPC4PIJK2t0LPMlFXPywhtQ3InQI03TZB8xQtAmZbFvL8zGKldrUytB-vRpdowuRrIZHeYAoo3ztqWfyTjSK10AlPROQ1MOMj8ebJu2I13EJOIMPN3Ew8T49CLrWx3BU25kMPxOepV-ZHH41Yq6RTlJxS50n4tN2U9yAwT5H6jyTm5JZotEI.V9CPkWxi3M1TXK4QjY6pHta8cZT1SCrMuwitKcw3Tf8&dib_tag=se&gad_source=1&hvadid=398050581775&hvdev=c&hvexpln=0&hvlocphy=9062096&hvnetw=g&hvocijid=10286777799752277345--&hvqmt=b&hvrand=10286777799752277345&hvtargid=kwd-770343112996&hydadcr=26891_2178119&keywords=macbook+air+16gb+ram+512gb+ssd&mcid=83b1c8d4b89934a69f63300883c17631&qid=1779812861&sr=8-1-spons&aref=6acDS3uetE&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+      "flipkart_link":"https://www.flipkart.com/apple-macbook-air-m2-16-gb-256-gb-ssd-macos-sequoia-mc7x4hn-a/p/itmdc5308fa78421",
+      "rating": 4.7
+    },
+    {
+      "name": "Sony PS5",
+      "image": "https://m.media-amazon.com/images/I/619BkvKW35L._AC_SL1500_.jpg",
+      "amazon_price": 54990,
+      "flipkart_price": 53990,
+      "meesho_price": 54500,
+      "flipkart_link": "https://www.flipkart.com/sony-playstation-5-console-825-gb/p/itma828c9032dd29",
+      "amazon_link": "https://www.amazon.in/Sony-CFI-2008A01X-PlayStation%C2%AE5-Console-slim/dp/B0CY5HVDS2?th=1",
+      "rating": 4.9
+    },
+    {
+      "name": "OnePlus Nord CE 3",
+      "image": "https://m.media-amazon.com/images/I/71AvQd3VzqL._AC_SL1500_.jpg",
+      "amazon_price": 26999,
+      "flipkart_price": 25999,
+      "meesho_price": 26200,
+      "amazon_link": "https://www.amazon.in/OnePlus-Nord-Surge-128GB-Storage/dp/B0C9QS5G2R",
+      "flipkart_link": "https://www.flipkart.com/oneplus-nord-ce-3-lite-5g-pastel-lime-128-gb/p/itm2cd5a4e659035",
+      "rating": 4.4
+    },
+      {
+        "name": "Samsung Galaxy S25 5G",
+        "image": "https://images.samsung.com/is/image/samsung/assets/in/smartphones/galaxy-s25/",
+        "amazon_price": 59500,
+        "flipkart_price": 58999,
+        "meesho_price": 59200,
+        "flipkart_link": "https://www.flipkart.com/samsung-galaxy-s25-5g-silver-shadow-128-gb/p/itm45d1806d08782?pid=MOBHAUUXP2UEERU5&lid=LSTMOBHAUUXP2UEERU51YL2GP&marketplace=FLIPKART&q=Samsung+Galaxy+S25+5G%2C&store=tyy%2F4io&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=e92fefb9-66e7-45dc-956e-90d3cb4f6d77.MOBHAUUXP2UEERU5.SEARCH&ppt=sp&ppn=sp&ssid=6w0cb4ymlc0000001780081722517&qH=dbefa446213e32c6&ov_redirect=true",
+        "amazon_link": "https://www.amazon.in/Samsung-Smartphone-Icyblue-Snapdragon-ProVisual/dp/B0DSBVGKVF/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.Ll_hxb7H2i8UAvZa4Sv4DeCqavS3Z0a6WmIJP57MXkRAs_MyQZfvxKFclyrXK93PLWu7y_oGv5xcEMIYoRAilPbf7FsXmcnwlTK0T7eMBh6-CIVynGUH6ZI5rE47PSN7_rqTgaJwiNiiWxMcE3uaaIFN23tN_HCFVmdiRjoenJ37JgjeCOBYp1YYFTdQprw-DCng_EHbbmiiSacQeS4dPvFC0dSeuBqjm_HZcdreI6pEPNw-9bRtxCwcCPi7lRcd0gddGxKj3WFytz9_Yhoc1p-1XRdLflYgBrWyV-5EqyA.3vZJ3UBX8Zm0FoL-JVddd0QO135wFr6Q6RtH8MY2giA&dib_tag=se&keywords=%22Samsung%2BGalaxy%2BS25%2B5G&qid=1780081773&s=electronics&sr=1-1-spons&aref=7bFUzDYCy1&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1",
+        "rating": 4.6
+      },
+      {
+        "name": "Samsung Galaxy S25 Ultra 5G",
+        "image": "https://images.samsung.com/is/image/samsung/assets/in/smartphones/galaxy-s25-ultra/",
+        "amazon_price": 94399,
+        "flipkart_price": 93999,
+        "meesho_price": 94150,
+        "flipkart_link": "https://www.flipkart.com/samsung-galaxy-s25-ultra-5g-titanium-silverblue-256-gb/p/itm413a5c3f30151?pid=MOBH8K8U5FWQWD6G&lid=LSTMOBH8K8U5FWQWD6GCSYKJN&marketplace=FLIPKART&q=Samsung+Galaxy+S25+Ultra+5G&store=tyy%2F4io&srno=s_1_1&otracker=search&otracker1=search&fm=Search&iid=010249c7-e114-4d0b-9a82-e5711ee39394.MOBH8K8U5FWQWD6G.SEARCH&ppt=sp&ppn=sp&ssid=dy3mtwej340000001780081820209&qH=91dc0b874deb4110&ov_redirect=true",
+        "amazon_link": "https://www.amazon.in/Samsung-Galaxy-Ultra-Titanium-Storage/dp/B0FLQLT41D/ref=sr_1_4?crid=1CH9PCUTK9717&dib=eyJ2IjoiMSJ9.OxFJtfa9Szn4-F768MWqV2MUf_2jkM7_qN82691wNb7g7gXgWtXDBYwMMM3Lm3oNU1c0HDjqyRZu1ESpFn_B6DY1KWC574d3i05W7gwUpHLBUvV7tVDOP72r1DUR7T9CtEj818qC2u186q555p_Qr9pKedEsL2wy4pfRxEQYKwqHoaJhpt67rtE6eSywR1nrd_PDs6Fo9Xe0Pv0jZbNlEHFy337hAK5Xl4T7VXJDG_o.hBTXlRdvNM1b3PQHMjvjkih9aQmdRHdd-z6-ZxcGn9g&dib_tag=se&keywords=%22samsung+galaxy+s25+ultra+5g&qid=1780081901&sprefix=samsung+galaxy+s25+ultr+5g%2Caps%2C308&sr=8-4",
+        "rating": 4.6
+      },
+      {
+        "name": "Samsung Galaxy S25 5G Mint",
+        "image": "https://images.samsung.com/is/image/samsung/assets/in/smartphones/galaxy-s25/",
+        "amazon_price": 62999,
+        "flipkart_price": 62499,
+        "meesho_price": 62750,
+        "flipkart_link": "https://www.flipkart.com/",
+        "amazon_link": "https://www.amazon.in/",
+        "rating": 4.6
+      },
+      {
+        "name": "Logitech M240 Wireless Mouse",
+        "image": "https://resource.logitech.com/content/dam/logitech/en/products/mice/m240/gallery/m240-black-gallery-1.png",
+        "amazon_price": 895,
+        "flipkart_price": 849,
+        "meesho_price": 875,
+        "flipkart_link": "https://www.flipkart.com/",
+        "amazon_link": "https://www.amazon.in/",
+        "rating": 4.3
+      },
+      {
+        "name": "OnePlus 15R 5G Mint Breeze",
+        "image": "https://image01.oneplus.net/",
+        "amazon_price": 45800,
+        "flipkart_price": 45499,
+        "meesho_price": 45650,
+        "flipkart_link": "https://www.flipkart.com/",
+        "amazon_link": "https://www.amazon.in/",
+        "rating": 4.6
+      },
+      {
+        "name": "Realme GT 7T Racing Yellow 256GB",
+        "image": "https://image01.realme.net/general/",
+        "amazon_price": 30499,
+        "flipkart_price": 29999,
+        "meesho_price": 30200,
+        "flipkart_link": "https://www.flipkart.com/",
+        "amazon_link": "https://www.amazon.in/",
+        "rating": 4.5
+      },
+      {
+        "name": "Realme GT 7T IceSense Black 256GB",
+        "image": "https://image01.realme.net/general/",
+        "amazon_price": 30499,
+        "flipkart_price": 29999,
+        "meesho_price": 30200,
+        "flipkart_link": "https://www.flipkart.com/",
+        "amazon_link": "https://www.amazon.in/",
+        "rating": 4.5
+      },
+      {
+        "name": "Realme GT 7T IceSense Black 512GB",
+        "image": "https://image01.realme.net/general/",
+        "amazon_price": 32999,
+        "flipkart_price": 32499,
+        "meesho_price": 32750,
+        "flipkart_link": "https://www.flipkart.com/",
+        "amazon_link": "https://www.amazon.in/",
+        "rating": 4.5
+      }
+    ]
+}

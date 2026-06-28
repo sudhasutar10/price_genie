@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "name": "Rich Dad Poor Dad",
+      "image": "https://m.media-amazon.com/images/I/81bsw6fnUiL.jpg",
+      "rating": 4.6,
+      "amazon_price": 299,
+      "flipkart_price": 280,
+      "meesho_price": 270,
+      "flipkart_link": "https://www.flipkart.com/search?q=rich+dad+poor+dad&sid=bks&as=on&as-show=on&otracker=AS_QueryStore_OrganicAutoSuggest_1_5_na_na_na&otracker1=AS_QueryStore_OrganicAutoSuggest_1_5_na_na_na&as-pos=1&as-type=RECENT&suggestionId=rich+dad+poor+dad%7CBooks&requestId=b52e920e-2ccc-4a36-aeed-cfea9c24a999&as-searchtext=rich%20dad%20poor%20dad",
+      "amazon_link":"https://www.amazon.in/Rich-Dad-Poor-Middle-Anniversary/dp/1612681131/ref=sr_1_3?crid=3M4DWDXXM0GLK&dib=eyJ2IjoiMSJ9.y7O8h4lj0TEhWugy0UCeAm9ubGqBqin1MP8fRt0gXy9Ev1F-xfJ-RBxbhZaEkHj5IdcJicTOBKoyJcPmeJfcRTB09XsCvL1ZV0VfeUSX5vkeOnufY0b-Z4XM2cVRMQI0CLY4pFnG8Oh5ZyEOJOjPxer74NexccJs3wiw3kcWIwQtUvKNE8untisTfjM7U1thFkNgsDhf_I6FlXBtmOwoA_E4a0SxyVJ2mFmgXLZQadc.VtpopV_POqGO529whslGRUcGBu_mqCV8aruP76eWQVA&dib_tag=se&keywords=rich+dad+poor+dad+book+in+english&qid=1779996009&sprefix=rich%2Caps%2C425&sr=8-3",
+      "meesho_link": "https://www.meesho.com/rich-dad-poor-dad-english/p/fn5znx"
+    },
+    {
+      "name": "Atomic Habits",
+      "image": "https://m.media-amazon.com/images/I/91bYsX41DVL.jpg",
+      "rating": 4.8,
+      "amazon_price": 499,
+      "flipkart_price": 470,
+      "meesho_price": 450,
+      "flipkart_link": "http://flipkart.com/atomic-habits-easy-proven-way-build-good-break-bad/p/itmfcyurt9pfakjh?pid=9781847941831&lid=LSTBOK9781847941831IXYBXE&marketplace=FLIPKART&q=Atomic+Habits%2C&store=bks&srno=s_1_3&otracker=search&otracker1=search&fm=search-autosuggest&iid=e8793c01-3bee-4281-be25-d62c8a2813c7.9781847941831.SEARCH&ppt=sp&ppn=sp&ssid=arvodlalcg0000001779996084378&qH=be854e9e816bbb7a&ov_redirect=true&ov_redirect=true",
+      "amazon_link":"https://www.amazon.in/Atomic-Habits-James-Clear/dp/1847941834/ref=sr_1_1?crid=1HMZD4C3ZNH9J&dib=eyJ2IjoiMSJ9.xAoqssi61EZJQQ1VLeENK2OGZPVFZhwBYt4uERHvNuVcn7Vnq2cLoYMHXr2-xzZ3GeVLw6LhW2XRJlXlJ2MXZQkyHrAyyaY1zhF3mnKI9W0fwIJgsfw18PnC174GpNYUXSuwbXhXVwmRs4Ycmlp5PpxcYCwHMyTjJBqBqP8pEc17CV6q8CZsIEywBGOJHFpe1z6nYdrKNtle6jUH-93EzzmIpHdk1T65D4dxxSV53u4.XT90h3M2DsToAigWXZTbDUqs6GZnvUm9b_CMAS5WFto&dib_tag=se&keywords=%22Atomic+Habits%22%2C&qid=1779996064&sprefix=atomic+habits+%2C%2Caps%2C287&sr=8-1",
+      "meesho_link": "https://www.meesho.com/atomic-habits-by-james-clear/p/flcd56"
+    },
+    {
+      "name": "The Alchemist",
+      "image": "https://m.media-amazon.com/images/I/71aFt4+OTOL.jpg",
+      "rating": 4.7,
+      "amazon_price": 350,
+      "flipkart_price": 330,
+      "meesho_price": 310,
+      "flipkart_link": "https://www.flipkart.com/alchemist-journey-dreams-tale-destiny-courage/p/itmfc9jxsc7dckfm?pid=9788172234980&lid=LSTBOK9788172234980F86E05&marketplace=FLIPKART&q=The+Alchemist&store=bks&spotlightTagId=default_BestsellerId_bks&srno=s_1_2&otracker=search&otracker1=search&fm=Search&iid=c76a72da-c387-45fc-b627-84be97412bf7.9788172234980.SEARCH&ppt=sp&ppn=sp&ssid=20mz1tnklc0000001779996235855&qH=f861e3a265180ead&ov_redirect=true&ov_redirect=true",
+      "amazon_link":"https://www.amazon.in/Alchemist-Paulo-Coelho/dp/8172234988/ref=sr_1_1?crid=3D5SBL8OEZ17G&dib=eyJ2IjoiMSJ9.k8e-2GhwBvoJ3otjpPjZUQhjz4f2BiTdtswYGBw1pB5_G-bgajsT98hNwX3TrIZEOt0Um0gpz4X5Beh4nmmW2_AadZH8nNcm-Zkae3FSlMcn6Ub2Adr2ADob6uBsfdlU0-q_jBAc4ohpDveS5C3jwGm4kvMwCy-kOtbmpaLWgoqpG9nIvuviSIjh4AmJLF0oX33nEtsvjcehhxNrvw0rqK9eEcOGxcFNmX6UGkJCyZM.xBFuuyo0qvGuhwxctr1HSi2Z9yGTpxf_kQvjJKbe3gw&dib_tag=se&keywords=%22The+Alchemist%22%2C&qid=1779996219&sprefix=the+alchemist+%2C%2Caps%2C299&sr=8-1",
+      "meesho_link": "https://www.meesho.com/the-alchemist-by-panlo-coelho-noveldramafantacy-fictionadvanture-fictionthe-alchemist-is-worth-reading-by-readers/p/2n5g8l"
+    }
+  ]
+}

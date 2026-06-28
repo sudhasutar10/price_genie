@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "name": "Remote Control Car",
+      "image": "https://m.media-amazon.com/images/I/81ap+We87nL._AC_UF1000,1000_QL80_.jpg",
+      "rating": 4.5,
+      "amazon_price": 1499,
+      "flipkart_price": 1399,
+      "meesho_price": 1299,
+      "flipkart_link": "",
+      "amazon_link":"",
+      "meesho_link": ""
+    },
+    {
+      "name": "Teddy Bear",
+      "image": "https://cdn.flowersnfruits.com/uploads/product/flowers_n_fruits/1631952424_1692.jpg",
+      "rating": 4.7,
+      "amazon_price": 799,
+      "flipkart_price": 749,
+      "meesho_price": 699,
+      "flipkart_link": "",
+      "amazon_link":"",
+      "meesho_link": ""
+    },
+    {
+      "name": "LEGO Building Blocks",
+      "image": "https://m.media-amazon.com/images/I/91HNswR5tIL.jpg",
+      "rating": 4.8,
+      "amazon_price": 2499,
+      "flipkart_price": 2399,
+      "meesho_price": 2299,
+      "flipkart_link": "",
+      "amazon_link":"",
+      "meesho_link": ""
+    },
+    {
+      "name": "Barbie Doll Set",
+      "image": "https://www.funcorp.in/cdn/shop/files/236054_6_1_500x_730de698-ff98-46b7-ab7a-04f2cc840f60.jpg?v=1734697757",
+      "rating": 4.6,
+      "amazon_price": 1199,
+      "flipkart_price": 1099,
+      "meesho_price": 999,
+      "flipkart_link": "",
+      "amazon_link":"",
+      "meesho_link": ""
+    }
+  ]
+}

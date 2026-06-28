@@ -1,0 +1,58 @@
+name: price_genie
+description: AI Powered Price Comparison App
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  speech_to_text: ^6.6.0
+  cupertino_icons: ^1.0.8
+  fl_chart: ^0.68.0
+  # STORAGE
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+  google_mlkit_text_recognition: ^0.13.0
+
+  # OPEN URLS
+  url_launcher: ^6.2.5
+
+  # AI CHATBOT
+  http: ^1.2.1
+
+  # UI
+  google_fonts: ^6.2.1
+
+  # ICONS
+  flutter_staggered_grid_view: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+
+    # LOGOS
+    - assets/logos/amazon.jpg
+    - assets/logos/flipkart.jpg
+    - assets/logos/meesho.png
+
+    # JSON FILES
+    - assets/products.json
+    - assets/electronics.json
+    - assets/fashion.json
+    - assets/grocery.json
+    - assets/books.json
+    - assets/beauty.json
+    - assets/toys.json
